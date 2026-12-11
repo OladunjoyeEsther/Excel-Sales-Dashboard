@@ -13,8 +13,9 @@ A personal Excel dashboard analyzing sales performance across Nigerian regions.
 - PivotTables & Charts
 - Power Query
 
-### Dashboard preview 
-(Excel Dashboard.jpg)
+### Dashboard Preview
+
+![Sales Dashboard](Excel%20Dashboard%20.jpg)
 
 ---
 
